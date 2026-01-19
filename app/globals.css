@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Fedorovsk UCS', sans-serif;
+}
+h1, h2, h3, h4, h5, h6, .elez{
+  font-family: 'Elizabeta Modern', sans-serif;
+}
+
+
+@font-face {
+  font-family: 'Elizabeta Modern';
+  src: url('/fonts/elizabeta-modern.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Fedorovsk UCS';
+  src: url('/fonts/fedorovsk-ucs.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.bg-fon {
+   background-image: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://istoriya-islama.github.io/historiislam/img/harun.jpeg');
+}
